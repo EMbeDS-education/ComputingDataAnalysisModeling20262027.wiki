@@ -1,4 +1,6 @@
-This is the home page of the classes on Process Mining held by Andrea Vandin for the course **BPM** at the University of Pisa, Master Degree in Data Science and Business Informatics
+This is the home page of the classes on Process Mining 
+- held by Andrea Vandin 
+- for the course **BPM** at the University of Pisa, Master Degree in Data Science and Business Informatics
 
 # Material for classes
 
