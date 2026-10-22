@@ -8,5 +8,31 @@ The general calendar of the courses __is provided below__ (or will be made avail
 
 - The courses are planned to be run both in the first (end of 2026) and second (beginning of 2027) semesters of academic year 2026/2027
 
+## __PDAI__
+
+PDAI: Programming & Data Analytics & AI. Andrea Vandin, 40h
+- Module 1, First semester, 20h (14h lectures, 6h practicum), 3 weeks,  
+- Module 2-PM, Second semester, 20h (14h lectures, 6h practicum), 3 weeks,  
+
+
+__PDAI 1__
+
+| Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
+|---|---|---|---|---|
+|1 |MON 02/11/26| 14:00-17:00 3 hours| Introduction <br> Console I/O & Variables & Data types & operations| Centrale, Aula 3 |
+|2 |MON 09/11/26| 13:30-16:30, 3 hours| Collections & First taste of plots | Centrale, Aula 3 |
+|3 |FRI 13/11/26| 15:00-18:00, 3 hours| Control statements (if, loops) <br> CSV manipulation of COVID-19 data | Boyl, Sala conferenze |
+|4 |TUE 17/11/26| 13:45-15:45, 2 hours| Functions <br> Creation of wordclouds from online news | Maffi, Aula 1 |
+|5 |MON 23/11/26| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Maffi, Aula 1 |
+|6 |TUE 01/12/26| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula Magna Storica|
+|7 |WED 02/12/26| 15:00-18:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3 |
+
+
+
+
+
+
+
+
 
 # TBD
