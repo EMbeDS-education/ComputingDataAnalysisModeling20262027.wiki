@@ -21,9 +21,8 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 
 **Lecturer**: Andrea Vandin (andrea.vandin@santannapisa.it)
 
-**Co-lecturer for PDAI1**: Daniele Giachini (daniele.giachini@santannapisa.it), 1-hour digression on Agent-based models)<br/>
-**Guest-lecturers  for PDAI2 PM**: 
- - TBD
+**Co-lecturer for PDAI1**: Daniele Giachini (daniele.giachini@santannapisa.it), 2-hours digression on Agent-based models)<br/>
+**Guest-lecturers  for PDAI2 PM**: TBD
 
 *History*: 
 - In its first editions, the course has been originally co-designed and co=managed with Dr. Daniele Licari, now at Bank of Italy.
