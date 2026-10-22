@@ -23,14 +23,13 @@ This is the home page of the classes on Process Mining
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_extra_PM_and_Data.ipynb)
 
 
-###  EXTRA MATERIAL. Topic covered by Prof. Bruni: Mining Petri nets with the Alpha miner
-  - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/raw/main/BPM_PM/jupyter/jupyterNotebooks/PM_extra_PetriNets_AlphaMiner.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_extra_PetriNets_AlphaMiner.ipynb)
-
-
 ###  Class 3: Mining Dependency graphs with the Heuristic miner
   - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/raw/main/BPM_PM/jupyter/jupyterNotebooks/PM_03DependencyGraphs_HeuristicMiner.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_03DependencyGraphs_HeuristicMiner.ipynb)
+  - EXTRA MATERIAL. Topic covered by Prof. Bruni: Mining Petri nets with the Alpha miner
+     - [Notebook](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/raw/main/BPM_PM/jupyter/jupyterNotebooks/PM_extra_PetriNets_AlphaMiner.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/BPM_PM/jupyter/jupyterNotebooks/PM_extra_PetriNets_AlphaMiner.ipynb)
+
 
 
 ###  Class 4: Conformance checking: how good is my model? How good is the log?
