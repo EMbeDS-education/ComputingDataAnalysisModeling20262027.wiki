@@ -1,4 +1,3 @@
-Please use the right-sidebar to navigate the pages of interest.
 
 **Instructor**: Paolo Ferragina (paolo.ferragina@santannapisa.it) 
  
