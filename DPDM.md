@@ -1,7 +1,7 @@
 # TO BE UPDATED
 
 
-Homepage of course Dynamic models for panel data
+Homepage of course Dynamic panel data models
 
 **Instructor**: Laura Magazzini, ([laura.magazzini@santannapisa.it](mailto:laura.magazzini@santannapisa.it))
 
