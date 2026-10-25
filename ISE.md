@@ -22,7 +22,7 @@
 
 ***
 
-**Topics of the lectures**: 
+**Topics of the lectures [TO BE UPDATED]**: 
 
 - Topic 1 (Introduction, [slides](https:)) [MRS: Chap 1, and Sect. 2.3-2.4]: 
   - Modern IR, not just search engines! 
