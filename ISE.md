@@ -11,10 +11,16 @@
 
 **Description**: The goal of this course is to introduce, with a light technical yet rigorous educational approach, the main methodologies, algorithms, and AI techniques that underlie the design of modern search engines and, more generally, Information Retrieval systems. The lectures will describe, study, and analyze the main components of a search engine: Crawler, Parser, Indexer, Query Resolver, Query and Document Annotator, and Results Ranker. We will also delve deeply into the novel Generative AI tools and how they contribute to shaping a new search task. The structure of the lectures will also allow us to talk about text mining and text analytics in general, thus stimulating multi-disciplinary discussions that pertain to other applications, not limited to (web) search.
 
+**Research opportunities on these topics**: If interested, you can contact the teacher because there is the possibility of a single credit of research (1 CFU). 
+
+
+***
 **Materials**: 
 - C.D. Manning, P. Raghavan, H. Schutze. [Introduction to Information Retrieval](http://nlp.stanford.edu/IR-book/information-retrieval-book.html). Cambridge University Press, 2008. 
 - P. Ferragina. [Pearls of Algorithm Engineering](https://www.cambridge.org/core/books/pearls-of-algorithm-engineering/95061352D7263CCCBD4F243018236EB2). Cambridge University Press, 2023. [see [errata corrige](https://docs.google.com/document/d/1FhZ6HbhOxulCDzuAaGdUN8zEkTQbeCO3jJlOFklB6gM)]
 - Slides and other support materials for this course will be made available through this repository.
+
+***
 
 **Topics of the lectures**: 
 
