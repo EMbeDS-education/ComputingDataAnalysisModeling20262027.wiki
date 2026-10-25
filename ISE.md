@@ -11,7 +11,7 @@
 
 **Description**: The goal of this course is to introduce, with a light technical yet rigorous educational approach, the main methodologies, algorithms, and AI techniques that underlie the design of modern search engines and, more generally, Information Retrieval systems. The lectures will describe, study, and analyze the main components of a search engine: Crawler, Parser, Indexer, Query Resolver, Query and Document Annotator, and Results Ranker. We will also delve deeply into the novel Generative AI tools and how they contribute to shaping a new search task. The structure of the lectures will also allow us to talk about text mining and text analytics in general, thus stimulating multi-disciplinary discussions that pertain to other applications, not limited to (web) search.
 
-**Research opportunities on these topics**: If interested, you can contact the teacher because there is the possibility of a single credit of research (1 CFU). 
+**Research opportunities on these topics**: If interested, you can contact the teacher because there is the possibility of a single credit of research (1 CFU) developing AI-based tools for Software Heritage Archive or Health Science. 
 
 
 ***
