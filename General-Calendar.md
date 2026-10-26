@@ -27,6 +27,30 @@ __PDAI 1__
 |6 |TUE 01/12/26| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula Magna Storica|
 |7 |WED 02/12/26| 15:00-18:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Centrale, Aula 3 |
 
+## __Biostatistics__
+
+Biostatistics, Valentina Lorenzoni, 18h
+
+| Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
+|---|---|---|---|---|
+November-December 2026 TBD
+
+## __Lab Applied Statistics__
+
+Lab Applied Statistics, Chiara Seghieri & Valentina Lorenzoni, 10h
+
+| Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
+|---|---|---|---|---|
+March-April 2027 TBD
+
+## __ASM2__
+
+ASM2, Valentina Lorenzoni, 20h
+
+| Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
+|---|---|---|---|---|
+March-May 2027 TBD
+
 
 
 
