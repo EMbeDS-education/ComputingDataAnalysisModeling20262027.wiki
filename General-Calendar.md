@@ -43,8 +43,8 @@ First semester, November - December 2026
 
 __ASM 1__
 
-| Class| Date | Time |   Location |
-|---|---|---|---|---|
+| Class| Date | Time | Location |
+|---|---|---|---|
 |1 |TUE 03/11/26| 15:00-17:00  2 hours | Centrale, Aula 5 |
 |2 |THU 05/11/26| 14:00-17:00, 3 hours | Centrale, Aula 2 |
 |3 |MON 09/11/26| 14:00-17:00, 3 hours | Maffi, Aula 3   |
