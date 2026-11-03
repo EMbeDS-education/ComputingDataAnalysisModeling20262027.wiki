@@ -8,7 +8,7 @@ Please use the right-sidebar to navigate the pages of interest.
 
 **Language**: English
 
-**Duration**: Nov-Dec 2025, 20h.
+**Duration**: Nov-Dec 2026, 20h.
 
 **NOTE**: The course has limited seats; potential students from the PhD in AI should send an email to Prof.ssa Seghieri ([chiara.seghieri@santannapisa.it](mailto:chiara.seghieri@santannapisa.it)) to register for the course.
 
@@ -38,15 +38,14 @@ Evaluation will be based on oral examination of the group project work.
 # SLIDES, CODES, AND OTHER MATERIALS
 
 ### Class 1: Introduction
-* [Introduction to Applied Statistical Modelling](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/1_Introduction%20to%20Statistics.pdf): General information about the course, final exam, and introduction to the theoretical statistical background
+* [Introduction to Applied Statistical Modelling](): General information about the course, final exam, and introduction to the theoretical statistical background
 
 ### Class 1-2: 
-* [Slides on Linear Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/2-Linear%20Regression.pdf)
+* [Slides on Linear Regression]()
 
 * Exercise on R: 
     * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
-    * [Walmart Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Walmart_Sales.csv) - [Walmart columns description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Walmart_col_description.pdf)
-    * [Walmart R - Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/1_Linear_regression_walmart.R)
+    * [Database for assignment]()
 
 
 ### Class 3-4: 
@@ -54,8 +53,6 @@ Evaluation will be based on oral examination of the group project work.
 
 * Exercise on R: 
     * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/2_Generalized_Linear_Model.pdf) | [db GLM-1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/heart.csv) | [db Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/wine_quality.csv) | [db Multinomial Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/multinomial_logit_nation.csv) - documentation at this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/tree/main/ASM)
-    * [R-Studio baseline file](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/GLM_baseline.R) | [R-Studio final script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/R_Toolkit_GLM_1.R)
-    * [Spotify Database for assignment](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/spotify_data_new.csv) - [Spotify Database description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/spotify_doc.pdf): Data were scaled and balanced to provide better performance in the regression model. | [Original Spotify db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/spotify_data.csv)
 
 ### Class 5: 
 * [Slides on Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/4_ordinalogitmodel.pdf)
@@ -68,7 +65,6 @@ Evaluation will be based on oral examination of the group project work.
 
 * Exercise on R: 
     * [GLM Toolkit - 2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/3_Generalized_Linear_Model_Poisson.pdf) | [Script: GLM Toolkit - 2]()
-    * [NYC Bicycle Database for assignment]() | [Documentation]()
 
 ### Class 7: 
 * [Raw code for in-class exercise](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/TITANIC_raw.R) | [Titanic db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/TITANIC.xlsx)
@@ -76,13 +72,10 @@ Evaluation will be based on oral examination of the group project work.
 
 * Exercise on R: 
     * [Multivariate Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/6_Multivariate_Analysis_toolkit.pdf) | [Multivariate Toolkit Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Multivariate_toolkit.R)
-    * [Database 1 - Survey PS](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/DATA_PS.dta) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/questionario%20id%20monitor%20semplificato.doc)
-    * [Database 2 - PCA Breast Cancer](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/WDBC.csv) | [Documentation](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/WDBC.doc)
+    * [Database 1 - Survey PS]()
+    * [Database 2 - PCA Breast Cancer]() | [Documentation]()
 
 ### Final Exam 
-* [Slides](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/ASM1_final%20assignment.pptx)
-* [Paper](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Durante_2017_UNPACKING%20SOCIAL%20CAPITAL.pdf) 
-
 
 ### Toolkit Database
 * At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/tree/main/ASM), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam.
