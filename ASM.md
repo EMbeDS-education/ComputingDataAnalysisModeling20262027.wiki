@@ -38,7 +38,7 @@ Evaluation will be based on oral examination of the group project work.
 # SLIDES, CODES, AND OTHER MATERIALS
 
 ### Class 1: Introduction
-* [Introduction to Applied Statistical Modelling](): General information about the course, final exam, and introduction to the theoretical statistical background
+* [Introduction to Applied Statistical Modelling](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20252026/blob/main/ASM/1_Introduction%20to%20Statistics.pdf): General information about the course, final exam, and introduction to the theoretical statistical background
 
 ### Class 1-2: Linear Regression
 
