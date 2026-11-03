@@ -40,40 +40,15 @@ Evaluation will be based on oral examination of the group project work.
 ### Class 1: Introduction
 * [Introduction to Applied Statistical Modelling](): General information about the course, final exam, and introduction to the theoretical statistical background
 
-### Class 1-2: 
-* [Slides on Linear Regression]()
+### Class 1-2: Linear Regression
 
-* Exercise on R: 
-    * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
-    * [Database for assignment]()
+### Class 3-4: Generalized Linear Models
 
+### Class 5: Ordinal Logit
 
-### Class 3-4: 
-* [Slides on Generalized Linear Models](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/3-GLM.pdf)
+### Class 6: Poisson Regression
 
-* Exercise on R: 
-    * [GLM Toolkit - 1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/2_Generalized_Linear_Model.pdf) | [db GLM-1](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/heart.csv) | [db Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/wine_quality.csv) | [db Multinomial Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/multinomial_logit_nation.csv) - documentation at this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/tree/main/ASM)
-
-### Class 5: 
-* [Slides on Ordinal Logit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/4_ordinalogitmodel.pdf)
-
-* Exercise on R: 
-    * GLM Toolkit - 1: Reference and assignment on Ordinal Logit are the same as GLM Toolkit 1 (Class 3-4)
-
-### Class 6: 
-* [Slides on Poisson Regression](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/5-poisson.pdf)
-
-* Exercise on R: 
-    * [GLM Toolkit - 2](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/3_Generalized_Linear_Model_Poisson.pdf) | [Script: GLM Toolkit - 2]()
-
-### Class 7: 
-* [Raw code for in-class exercise](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/TITANIC_raw.R) | [Titanic db](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/TITANIC.xlsx)
-* [Slides on Multivariate Data Analysis](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/6_Multivariate%20analysis.pdf) | [Extra Material](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/AdM_cap5_cap6_.pdf)
-
-* Exercise on R: 
-    * [Multivariate Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/6_Multivariate_Analysis_toolkit.pdf) | [Multivariate Toolkit Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Multivariate_toolkit.R)
-    * [Database 1 - Survey PS]()
-    * [Database 2 - PCA Breast Cancer]() | [Documentation]()
+### Class 7: In-Class Exercise
 
 ### Final Exam 
 
