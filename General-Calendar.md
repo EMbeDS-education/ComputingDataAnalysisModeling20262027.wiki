@@ -35,6 +35,24 @@ Biostatistics, Valentina Lorenzoni, 18h
 |---|---|---|---|---|
 November-December 2026 TBD
 
+## __ASM 1__
+
+ASM: Applied Statistical Modeling 1. Chiara Seghieri Vandin, 20h
+First semester, November - December 2026 
+
+
+__ASM 1__
+
+| Class| Date | Time |   Location |
+|---|---|---|---|---|
+|1 |TUE 03/11/26| 15:00-17:00  2 hours | Centrale, Aula 5 |
+|2 |THU 05/11/26| 14:00-17:00, 3 hours | Centrale, Aula 2 |
+|3 |MON 09/11/26| 14:00-17:00, 3 hours | Maffi, Aula 3   |
+|4 |TUE 17/11/26| 14:00-17:00, 3 hours | Alliata, Aula 1 |
+|5 |MON 23/11/26| 14:00-17:00, 3 hours | Maffi, Aula 3   |
+|6 |TUE 26/12/26| 14:00-17:00, 3 hours | Maffi, Aula 3   |
+|7 |WED 03/12/26| 14:00-17:00, 3 hours | Maffi, Aula 2   |
+
 ## __Lab Applied Statistics__
 
 Lab Applied Statistics, Chiara Seghieri & Valentina Lorenzoni, 10h
