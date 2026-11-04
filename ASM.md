@@ -42,9 +42,12 @@ Evaluation will be based on oral examination of the group project work.
 
 ### Class 1-2: Linear Regression
 
-* Exercise on R: 
+* Practical part in RStudio: 
     * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
     * [Real Estate Database - Toolkit Reference](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Real_Estate_Valuation.csv)
+    * Exercise:
+        *[Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Linear_Regression_Exercise.csv)
+        *[Baseline Script and Description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Linear_Regression_EX.R)
 
 ### Class 3-4: Generalized Linear Models
 
