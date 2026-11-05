@@ -33,7 +33,14 @@ Biostatistics, Valentina Lorenzoni, 18h
 
 | Class| Date | Time  | Topic (may change according to pace of classes)   |   Location |
 |---|---|---|---|---|
-November-December 2026 TBD
+|1 |17/11/26| 16:00-18:00| Introduction to study design and epidemiological measures | Boyl, Aula TAO |
+|2 |19/11/26| 13:00-15:00| Descriptive and inferential statistics | Toscanelli, Aula 1 |
+|3 |24/11/26| 16:00-18:00| Linear regression analysis| Boyl, Aula 4 |
+|4 |01/12/26| 14:00-17:00| Logistic regression | Boyl, Aula 4 |
+|5 |11/12/26| 12:00-14:00| Other generalized linear models | Toscanelli, Aula 1 |
+|6 |15/12/26| 16:00-18:00| Time-to-event data | Toscanelli, Aula 1 |
+|7 |16/12/26| 16:00-18:00| Survival analysis| Toscanelli, Aula 1 |
+|8 |22/12/26| 16:00-18:00| ROC curve and multivariate analysis | Toscanelli, Aula 1 |
 
 ## __ASM 1__
 
