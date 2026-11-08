@@ -77,7 +77,7 @@ Students can attend single modules, therefore there will be an evaluation for ea
 
 **Attendance**: The course will be given in blended mode using 
 - the rooms specified in the general calendar 
-- remotely on WebEx. The recurrent meeting link is: https://santannapisa.webex.com/meet/a.vandin
+- remotely on MS Teams. If you are attending the course, you should have received instructions on how to join it.
 
 Allievi Ordinari of Scuola Superiore Sant'Anna have to attend the classes in person, if not explicitly justified (e.g., Allievi abroad participating to the ERASMUS project). 
 - All other attendees are allowed to attend in person only if enough seats are available (information on this is going to be provided via email). Alternatively, they will have to attend remotely on WebEx (this should not affect the learning process: some previous editions of the course were run mostly online).
