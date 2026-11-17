@@ -58,8 +58,8 @@ Evaluation will be based on oral examination of the group project work.
 * Practical part in RStudio: 
     * [GLM Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/GLM_Toolkit.pdf) -- [R Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/GLM_Analysis.R)
     * [Database Logit - Toolkit Reference](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/heart.csv) 
-    * [Database Ordinal Logit - Toolkit Reference](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Travel_Mode_Choice.csv)
-    * * [Database Multinomial Logit - Toolkit Reference]()
+    * [Database Ordinal Logit - Toolkit Reference]()
+    * * [Database Multinomial Logit - Toolkit Reference](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Travel_Mode_Choice.csv)
     * Exercise:
         [Database]()
         -- [Baseline Script and Description]()
