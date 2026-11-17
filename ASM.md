@@ -38,11 +38,11 @@ Evaluation will be based on oral examination of the group project work.
 # SLIDES, CODES, AND OTHER MATERIALS
 
 ### Class 1: Introduction
-* [Introduction to Applied Statistical Modelling](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/1_Introduction%20to%20Statistics.pdf): General information about the course, final exam, and introduction to the theoretical statistical background
+* [Introduction to Applied Statistical Modelling](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/L1_Statistics_introduction.pdf): General information about the course, final exam, and introduction to the theoretical statistical background
 
-### Class 1-2: Linear Regression
+### Class 2-3: Linear Regression
 
-* [Slide]()
+* [Slide](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/L2_3_Linear%20Regression.pdf)
 
 * Practical part in RStudio: 
     * [Linear Regression Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/1_Linear_Regression_Toolkit.pdf)
@@ -51,9 +51,9 @@ Evaluation will be based on oral examination of the group project work.
         [Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Linear_Regression_Exercise.csv)
         -- [Baseline Script and Description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Linear_Regression_EX.R)
 
-### Class 3-4: Generalized Linear Models
+### Class 4: Generalized Linear Models
 
-* [Slide]() 
+* [Slide](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/L4_GLM.pdf) 
 
 * Practical part in RStudio: 
     * [GLM Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/GLM_Toolkit.pdf) -- [R Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/GLM_Analysis.R)
@@ -64,9 +64,9 @@ Evaluation will be based on oral examination of the group project work.
         [Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Customer_Churn_GLM_Exercise.csv)
         -- [Baseline Script and Description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/GLM_EX.R)
 
-### Class 5: Ordinal Logit
+### Class 5: Ordinal & Multinomial Logit, Poisson Regression
 
-### Class 6: Poisson Regression
+### Class 6: Multivariate Regression
 
 ### Class 7: In-Class Exercise
 
