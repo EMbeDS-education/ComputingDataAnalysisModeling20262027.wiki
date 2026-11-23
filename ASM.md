@@ -65,12 +65,14 @@ Evaluation will be based on oral examination of the group project work.
         -- [Baseline Script and Description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/GLM_EX.R)
 
 ### Class 5: Ordinal & Multinomial Logit, Poisson Regression
+* [Slide](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/L5_6_Ordional_Multi.pdf) 
 
 ### Class 6: Multivariate Regression
 
 ### Class 7: In-Class Exercise
 
-### Final Exam 
+### Final Exam
+* [Slide](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Final%20assignment.pptx)  
 
 ### Toolkit Database
 * At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/tree/main/ASM), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam.
