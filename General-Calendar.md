@@ -25,7 +25,7 @@ __PDAI 1__
 |4 |TUE 17/11/26| 13:45-15:45, 2 hours| Functions <br> Creation of wordclouds from online news | Maffi, Aula 1 |
 |5 |MON 23/11/26| 14:00-17:00, 3 hours| Modules & Exceptions & OOP <br> Applications to economic ABM models | Maffi, Aula 1 |
 |6 |MON 30/11/26| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Toscanelli, Aula 1|
-|7 |THU 03/12/26| 14:00-17:00, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Toscanelli, Aula 1 |
+|7 |THU 03/12/26| 14:30-17:30, 3 hours| Advanced libraries for data manipulation (NumPy & Pandas) <br> Application to COVID-19 and Financial data | Toscanelli, Aula 1 |
 
 ## __Biostatistics__
 
