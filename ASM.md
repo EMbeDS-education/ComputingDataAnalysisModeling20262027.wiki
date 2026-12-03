@@ -65,11 +65,16 @@ Evaluation will be based on oral examination of the group project work.
         -- [Baseline Script and Description](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/GLM_EX.R)
 
 ### Class 5: Ordinal & Multinomial Logit, Poisson Regression
+
 * [Slide](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/L5_6_Ordional_Multi.pdf) 
 
 ### Class 6: Multivariate Regression
+
+* [Slide](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/6_Slide_multi_analysis.pdf)
+
 * Practical part in RStudio: 
-    * [R Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/multivariate_solution.R) -- [Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/wine.csv)
+    * [Multivariate Analysis Toolkit](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/6_Multivariate_Analysis.pdf)
+     * [R Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/multivariate_solution.R) -- [Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/wine.csv)
 
 ### Class 7: In-Class Exercise
 
