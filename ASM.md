@@ -68,6 +68,8 @@ Evaluation will be based on oral examination of the group project work.
 * [Slide](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/L5_6_Ordional_Multi.pdf) 
 
 ### Class 6: Multivariate Regression
+* Practical part in RStudio: 
+    * [R Script](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/multivariate_solution.R) -- [Database](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/wine.csv)
 
 ### Class 7: In-Class Exercise
 
