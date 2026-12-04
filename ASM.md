@@ -80,6 +80,8 @@ Evaluation will be based on oral examination of the group project work.
 
 ### Final Exam
 * [Slide](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/Final%20assignment.pptx)  
+* [Tracciato AVQ - Riferimenti](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/blob/main/ASM/AVQ_Tracciato_2024_RIFERIMENTO.xlsx)  
+
 
 ### Toolkit Database
 * At this [link](https://github.com/EMbeDS-education/ComputingDataAnalysisModeling20262027/tree/main/ASM), you will find all the databases covered in the different toolkits, along with the corresponding documentation. The directory also contains other databases that you can use to practice your skills or prepare your project for the final exam.
